@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>LGEA Attendance Scanner</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            background-color: #f8f9fa;
+        }
+        #staff-info {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #fff;
+        }
+        #staff-photo {
+            max-width: 200px;
+            max-height: 200px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="staff-info">
+        <h2>Please Scan Your Fingerprint</h2>
+        <img id="staff-photo" src="placeholder.png" alt="Staff Photo">
+        <h3 id="staff-name"></h3>
+        <p id="staff-details"></p>
+        <p id="message" class="text-info"></p>
+        <button id="scan-btn" class="btn btn-primary">Simulate Scan</button>
+        <button id="register-btn" class="btn btn-secondary mt-2">Register Test Staff</button>
+    </div>
+
+    <script>require('./renderer.js');</script>
+</body>
+</html>

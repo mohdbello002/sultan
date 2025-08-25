@@ -1,0 +1,19 @@
+{
+  "name": "attendance-scanner-client",
+  "version": "1.0.0",
+  "description": "Electron client for the biometric scanner",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "electron",
+    "biometric"
+  ],
+  "author": "Jules",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^13.1.7"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "attendance-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Electronic Attendance App",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "attendance",
+    "biometric",
+    "express"
+  ],
+  "author": "Jules",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
